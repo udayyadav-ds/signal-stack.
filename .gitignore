@@ -1,0 +1,20 @@
+﻿# Python / Backend
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.db
+*.sqlite
+*.sqlite-journal
+.env
+
+# Node / Frontend
+node_modules/
+.next/
+out/
+.env*.local
+
+# OS & Temp
+.DS_Store
+Thumbs.db
+*.tmp
